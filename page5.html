@@ -1,1 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .text-overlay {
+      position: absolute;
+      top: 100px;
+      left: 100px;
+      right: 100px;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 15px 20px;
+      border-radius: 5px;
+    }
 
+    header, .brand, nav, .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header {
+      justify-content: space-between;
+      padding: 8px 16px;
+      border-bottom: 4px solid #003366;
+      font-family: Arial, sans-serif;
+    }
+
+    .title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #0c3c6d;
+    }
+
+    .subtitle {
+      margin: 2px 0 0 0;
+      font-size: 0.65rem;
+      font-style: italic;
+      color: #b33636;
+    }
+
+    .navbar .nav-link {
+      color: #000000;
+      font-weight: 500;
+    }
+
+    .navbar {
+      border-bottom: 4px solid #003366;
+    }
+
+    body {
+      margin: 0;
+      min-height: 2600px;
+      background-color: #ffffff;
+      background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGWMliic2yX4A8KaM5AP99wxYDDubpMTUsDhyHWKdYmoUUNZZYomypEc&s=10");
+      background-repeat: no-repeat;
+      background-position: top center;
+      background-size: 100% auto;
+      background-attachment: scroll;
+    }
+    .member-box {
+    border: 2px solid black;
+    background-color: white;
+    padding: 15px;
+    }
+
+    .pic-box img {
+    width: 110px;
+    height: 110px;
+    }
+
+    footer {
+      background-color: #0b1f3a;
+      color: rgb(255, 255, 255);
+      padding: 12px;
+    }
+
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <div class="brand">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGWMliic2yX4A8KaM5AP99wxYDDubpMTUsDhyHWKdYmoUUNZZYomypEc&s=10" alt="logo" class="rounded-circle" style="height: 60px; width: 60px">
+        <div class="brand-text">
+          <h1 class="title">OPERATION BROTHERHOOD<br />MONTESSORI CENTER</h1>
+          <p class="subtitle">Since 1966</p>
+        </div>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">Home Page</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">Course Offer</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">Enroll Now</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">About the Group Member</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <button class="btn btn-primary" type="button">My portal</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">About the Group Members</h2>
+
+  <div class="row">
+    <div class="col-md-6 mb-4">
+      <div class="member-box">
+        <div class="row">
+          <div class="col-4 pic-box">
+            <img src="member1.jpg" alt="Member 1">
+          </div>
+          <div class="col-8">
+            <h5>Alezandra Llaguno</h5>
+            <p><b>Contributions:</b></p>
+            <ul>
+              <li>Navbar</li>
+              <li>Contact Us page</li>
+               <li>About us group members</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="col-md-6 mb-4">
+      <div class="member-box">
+        <div class="row">
+          <div class="col-4 pic-box">
+            <img src="member2.jpg" alt="Member 2">
+          </div>
+          <div class="col-8">
+            <h5>Member 2</h5>
+            <p><b>Contributions:</b></p>
+            <ul>
+              <li>Contribution 1</li>
+              <li>Contribution 2</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="col-md-6 mb-4">
+      <div class="member-box">
+        <div class="row">
+          <div class="col-4 pic-box">
+            <img src="member2.jpg" alt="Member 3">
+          </div>
+          <div class="col-8">
+            <h5>Member 3</h5>
+            <p><b>Contributions:</b></p>
+            <ul>
+              <li>Contribution 1</li>
+              <li>Contribution 2</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="col-md-6 mb-4">
+      <div class="member-box">
+        <div class="row">
+          <div class="col-4 pic-box">
+            <img src="member2.jpg" alt="Member 4">
+          </div>
+          <div class="col-8">
+            <h5>Member 4</h5>
+            <p><b>Contributions:</b></p>
+            <ul>
+              <li>Contribution 1</li>
+              <li>Contribution 2</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <footer class="text-center fixed-bottom">
+    <p class="m-0">2026 Alezandra Llaguno | ICT 9 Project</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
